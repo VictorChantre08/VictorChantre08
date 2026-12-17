@@ -18,7 +18,7 @@ Pós-graduando em Ciência de Dados · Santos, SP — Brasil 🇧🇷
 - 📊 Construo dashboards e análises que transformam dados brutos em informação para decisão
 - 🎓 Formado em Análise e Desenvolvimento de Sistemas e pós-graduando em Ciência de Dados (conclusão em ago/2027)
 - 📚 Estudando modelagem de dados avançada, SQL e Python
-- 🎯 Aberto a vagas júnior em análise de dados
+- 🎯 Aberto a vagas em análise de dados
 - 💬 Contato pelo [LinkedIn](https://www.linkedin.com/in/victor-laginestra-chantre/)
 
 ---
